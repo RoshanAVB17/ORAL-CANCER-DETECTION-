@@ -432,9 +432,9 @@ Get a **free** Gemini API key at https://aistudio.google.com/apikey
 
 import google.generativeai as genai
 
-GEMINI_API_KEY = 'AIzaSyDk71bc1S44KRANoZJYK99uTObrE7jqClY'  # <-- paste your free key here
+GEMINI_API_KEY = ''  # <-- paste your free key here
 
-USE_LLM = GEMINI_API_KEY != 'AIzaSyDk71bc1S44KRANoZJYK99uTObrE7jqClY'
+USE_LLM = GEMINI_API_KEY != ''
 
 if USE_LLM:
     genai.configure(api_key=GEMINI_API_KEY)
